@@ -1,0 +1,116 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-image: url('arka_plan_fotografi.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #fff;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 30px;
+    border-radius: 15px;
+    backdrop-filter: blur(5px);
+    width: 90%;
+    max-width: 600px;
+    height: auto;
+    box-sizing: border-box;
+    transition: opacity 0.5s ease; /* Konteynerin kaybolması için animasyon ekle */
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 30px;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 20px;
+    width: 100%;
+}
+
+.btn {
+    padding: 20px;
+    font-size: 1.5em;
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    transition: all 0.3s ease-in-out;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#yesBtn {
+    background-color: #28a745;
+    color: white;
+}
+
+#noBtn {
+    background-color: #dc3545;
+    color: white;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Sonuç ekranları için stil */
+.result-screen {
+    display: none; /* Varsayılan olarak tüm sonuç ekranlarını gizle */
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 30px;
+    border-radius: 15px;
+    backdrop-filter: blur(5px);
+    width: 90%;
+    max-width: 600px;
+    position: absolute; /* Ana içerikten bağımsız pozisyon */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    box-sizing: border-box;
+}
+
+.result-screen.visible {
+    display: flex; /* Gerekli olduğunda göster */
+}
+
+.result-screen h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+.result-screen img, .result-screen video {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Telefonlar için özel ayarlar */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.8em;
+    }
+    .btn {
+        font-size: 1.2em;
+        padding: 15px;
+    }
+}
